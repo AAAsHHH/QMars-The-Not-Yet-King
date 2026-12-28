@@ -50,7 +50,7 @@ Red and Blue each start on their own island. You only see what your team has exp
 
 > 🎬 **GIF PLACEHOLDER — media/fog-of-war.gif** *(5-8 s: the map revealing while you explore)*
 >
-> ![Fog of war](media/animals.gif.mp4)
+> ![Fog of war](media/animals.gif)
 
 
 ### ⚔️ Become what you need
