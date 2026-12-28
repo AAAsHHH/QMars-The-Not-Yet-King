@@ -13,20 +13,6 @@ become a soldier, archer or healer, and fight through the fog of war.
 
 </div>
 
----
-
-<!--
-  HOW TO ADD THE TRAILER (pick ONE):
-  1) Easiest: edit this file on github.com, put the cursor on the line below and drag your .mp4 / .webm into the editor.
-     GitHub uploads it and writes the link for you. Then delete the placeholder box.
-  2) Or put a picture with a link:  [![Trailer](media/trailer.png)](https://youtu.be/YOUR-VIDEO-ID)
--->
-
-> ## 🎬 TRAILER — PLACE YOUR VIDEO HERE
-> *(drag the .mp4 into the editor, or link a YouTube video — see the comment above. Delete this box afterwards.)*
-
----
-
 ## What is it?
 
 You start as a **worker** with an axe and an empty island. Chop wood, mine stone, build a settlement,
