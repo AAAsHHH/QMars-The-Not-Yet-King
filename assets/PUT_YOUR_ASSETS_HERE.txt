@@ -1,0 +1,1 @@
+copy your assets (textures, data ...) into this folder.

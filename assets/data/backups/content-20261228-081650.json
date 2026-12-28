@@ -1,0 +1,2093 @@
+{
+ "items": [
+  {
+   "name": "Wood",
+   "icon": "wood.png"
+  },
+  {
+   "name": "Gold",
+   "icon": "icon_gold.png"
+  },
+  {
+   "name": "Stone",
+   "icon": "icon_stone.png"
+  },
+  {
+   "name": "Meat",
+   "icon": "icon_food.png",
+   "food": true
+  },
+  {
+   "name": "5"
+  }
+ ],
+ "biomes": [
+  {
+   "name": "Grass",
+   "files": [
+    "grass_autotile.png",
+    "grass_autotile.jpg",
+    "grass_autotile.jpeg",
+    "grass_autotile.webp",
+    "grass_autotile"
+   ],
+   "color": "#3f8f3f",
+   "expand": [
+    1,
+    1
+   ]
+  },
+  {
+   "name": "Sand",
+   "color": "#d8c690",
+   "files": [
+    "sand_autotile.png"
+   ],
+   "expand": [
+    1,
+    1
+   ]
+  },
+  {
+   "name": "Taiga",
+   "color": "#d8c690",
+   "files": [
+    "taiga_autotile.png"
+   ],
+   "expand": [
+    1,
+    1
+   ]
+  },
+  {
+   "name": "Snow",
+   "color": "#d8c690",
+   "files": [
+    "snow_autotile.png"
+   ],
+   "expand": [
+    1,
+    1
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "name": "Torch",
+   "type": 2,
+   "color": "#ffd23c",
+   "light": 150,
+   "draw": "torch",
+   "expand": [
+    1,
+    1
+   ],
+   "blocks": [
+    [
+     0
+    ]
+   ],
+   "sprite": {
+    "frame": [
+     64,
+     64
+    ],
+    "seconds": 7,
+    "files": [
+     "torch.png"
+    ]
+   },
+   "fire": {
+    "files": [
+     "fire_2.png"
+    ],
+    "frame": [
+     32,
+     32
+    ],
+    "frames": 7,
+    "row": 0,
+    "seconds": 0.12,
+    "offset": [
+     0,
+     -30
+    ]
+   },
+   "lightOffset": [
+    null,
+    -30
+   ],
+   "lightDiffusion": 0.05,
+   "lightGlow": 0.2,
+   "flicker": 0.9,
+   "flickerSpeed": 0.4,
+   "fuel": {
+    "item": "Wood",
+    "capacity": 10,
+    "seconds": 30,
+    "dim": 0.6
+   },
+   "sound": {
+    "built": "ogg/combat/kick.ogg",
+    "loop": "ogg/ambient/campfire.ogg"
+   },
+   "cost": "Wood 2"
+  },
+  {
+   "name": "Campfire",
+   "type": 3,
+   "color": "#ff8228",
+   "light": 300,
+   "draw": "campfire",
+   "base": [
+    "campfire.png"
+   ],
+   "fire": {
+    "files": [
+     "fire_2.png"
+    ],
+    "frames": 7,
+    "frame": [
+     32,
+     32
+    ],
+    "seconds": 0.12,
+    "offset": [
+     0,
+     -24
+    ],
+    "size": [
+     64,
+     64
+    ]
+   },
+   "expand": [
+    1,
+    1
+   ],
+   "blocks": [
+    [
+     1
+    ]
+   ],
+   "lightDiffusion": 0,
+   "lightIntensity": 0.6,
+   "lightGlow": 0.65,
+   "flicker": 0.4,
+   "sprite": {
+    "frame": [
+     128,
+     128
+    ],
+    "files": [
+     "campfire.png"
+    ]
+   },
+   "sound": {
+    "loop": "ogg/ambient/campfire.ogg",
+    "built": "ogg/combat/kick.ogg"
+   },
+   "cost": "Wood 10, Stone 5"
+  },
+  {
+   "name": "church",
+   "type": 10,
+   "color": "#a0703c",
+   "expand": [
+    3,
+    6
+   ],
+   "light": 0,
+   "sprite": {
+    "files": [
+     "church.png"
+    ],
+    "frame": [
+     192,
+     320
+    ],
+    "frames": 1,
+    "row": 0,
+    "seconds": 0.2
+   },
+   "blocks": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "becomes": "Saint",
+   "interact": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "sound": {
+    "built": "ogg/combat/kick.ogg"
+   },
+   "cost": "Wood 20, Stone 20"
+  },
+  {
+   "name": "Barracks",
+   "type": 11,
+   "color": "#a0703c",
+   "expand": [
+    3,
+    4
+   ],
+   "light": 0,
+   "sprite": {
+    "files": [
+     "barracks.png"
+    ],
+    "frame": [
+     192,
+     256
+    ],
+    "frames": 1,
+    "row": 0,
+    "seconds": 0.2
+   },
+   "blocks": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "becomes": "Soldier",
+   "interact": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "sound": {
+    "built": "ogg/combat/shield-block.ogg"
+   },
+   "cost": "Wood 10, Stone 10"
+  },
+  {
+   "name": "Archery",
+   "type": 12,
+   "color": "#a0703c",
+   "expand": [
+    3,
+    3
+   ],
+   "light": 0,
+   "becomes": "Archer",
+   "sprite": {
+    "files": [
+     "archery.png"
+    ],
+    "frame": [
+     192,
+     192
+    ],
+    "frames": 1,
+    "row": 0,
+    "seconds": 0.2
+   },
+   "blocks": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "interact": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "sound": {
+    "built": "ogg/combat/arrow-hit.ogg"
+   },
+   "cost": "Wood 20"
+  },
+  {
+   "name": "castleRed",
+   "type": 16,
+   "color": "#b31414",
+   "expand": [
+    3,
+    3
+   ],
+   "light": 150,
+   "sprite": {
+    "files": [
+     "chest.png"
+    ],
+    "frame": [
+     128,
+     192
+    ],
+    "frames": 1,
+    "row": 0,
+    "seconds": 0.2
+   },
+   "blocks": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "castle": "red",
+   "interact": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "becomes": "Worker",
+   "lightIntensity": 0.5
+  },
+  {
+   "name": "castleBlue",
+   "type": 17,
+   "color": "#3c509f",
+   "expand": [
+    3,
+    3
+   ],
+   "light": 0,
+   "sprite": {
+    "files": [
+     "castle2.png"
+    ],
+    "frame": [
+     320,
+     256
+    ],
+    "frames": 1,
+    "row": 0,
+    "seconds": 0.2
+   },
+   "blocks": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "castle": "blue",
+   "interact": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "becomes": "Worker"
+  },
+  {
+   "name": "Right_slope",
+   "type": 18,
+   "color": "#a0703c",
+   "expand": [
+    1,
+    2
+   ],
+   "light": 0,
+   "sprite": {
+    "files": [
+     "slope_tiles_right.png"
+    ],
+    "frame": [
+     64,
+     128
+    ],
+    "frames": 1,
+    "row": 0,
+    "seconds": 0.2
+   },
+   "blocks": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "slope": true
+  },
+  {
+   "name": "Cliffs",
+   "type": 19,
+   "color": "#a0703c",
+   "expand": [
+    1,
+    1
+   ],
+   "light": 0,
+   "sprite": {
+    "files": [
+     "mountain_autotile.png"
+    ],
+    "frame": [
+     256,
+     384
+    ],
+    "frames": 1,
+    "row": 0,
+    "seconds": 0.2
+   },
+   "blocks": [
+    [
+     0
+    ]
+   ],
+   "cliff": true,
+   "item": "5"
+  },
+  {
+   "name": "Tower",
+   "type": 20,
+   "color": "#a0703c",
+   "expand": [
+    2,
+    4
+   ],
+   "light": 0,
+   "sprite": {
+    "files": [
+     "tower.png"
+    ],
+    "frame": [
+     128,
+     256
+    ],
+    "frames": 1,
+    "row": 0,
+    "seconds": 0.2
+   },
+   "blocks": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "tower": true,
+   "sound": {
+    "built": "ogg/combat/kick.ogg"
+   },
+   "cost": "Wood 5 , Stone 20"
+  },
+  {
+   "name": "Dock",
+   "type": 21,
+   "color": "#a0703c",
+   "expand": [
+    1,
+    1
+   ],
+   "light": 0,
+   "sprite": {
+    "files": [
+     "dock.png"
+    ],
+    "frame": [
+     64,
+     64
+    ],
+    "frames": 1,
+    "row": 0,
+    "seconds": 0.2
+   },
+   "blocks": [
+    [
+     0
+    ]
+   ],
+   "boat": true,
+   "interact": [
+    [
+     1
+    ]
+   ],
+   "becomes": "Boat Character",
+   "sound": {
+    "built": "ogg/combat/kick.ogg"
+   },
+   "cost": "Wood 15"
+  },
+  {
+   "name": "Woodcutting",
+   "type": 5,
+   "color": "#8a5a2b",
+   "expand": [
+    3,
+    3
+   ],
+   "blocks": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "becomes": "Lumberjack",
+   "sprite": {
+    "files": [
+     "woodcutting.png"
+    ],
+    "frame": [
+     192,
+     192
+    ],
+    "frames": 1,
+    "row": 0,
+    "seconds": 0.2
+   },
+   "interact": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "sound": {
+    "built": "ogg/combat/kick.ogg"
+   },
+   "cost": "Wood 10"
+  },
+  {
+   "name": "Butchery",
+   "type": 6,
+   "color": "#b04a4a",
+   "expand": [
+    3,
+    3
+   ],
+   "blocks": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "becomes": "Butcher",
+   "sprite": {
+    "files": [
+     "butcher_shop.png"
+    ],
+    "frame": [
+     144,
+     128
+    ],
+    "frames": 1,
+    "row": 0,
+    "seconds": 0.2
+   },
+   "interact": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "sound": {
+    "built": "ogg/combat/kick.ogg"
+   },
+   "cost": "Wood 10, Stone 5"
+  },
+  {
+   "name": "Mining",
+   "type": 7,
+   "color": "#6a6f78",
+   "expand": [
+    3,
+    3
+   ],
+   "blocks": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "becomes": "Miner",
+   "sprite": {
+    "files": [
+     "mining_building.png"
+    ],
+    "frame": [
+     192,
+     176
+    ],
+    "frames": 1,
+    "row": 0,
+    "seconds": 0.2
+   },
+   "interact": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "sound": {
+    "built": "ogg/combat/kick.ogg"
+   },
+   "cost": "Wood 20"
+  },
+  {
+   "name": "wall_1",
+   "type": 23,
+   "color": "#a0703c",
+   "expand": [
+    1,
+    1
+   ],
+   "light": 0,
+   "sprite": {
+    "files": [
+     "wall_1.png"
+    ],
+    "frame": [
+     256,
+     384
+    ],
+    "frames": 1,
+    "row": 0,
+    "seconds": 0.2
+   },
+   "blocks": [
+    [
+     1
+    ]
+   ],
+   "wall": true,
+   "sound": {
+    "built": "ogg/combat/punch.ogg"
+   },
+   "cost": "Stone 5"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Tree",
+   "type": 4,
+   "color": "#2e7d32",
+   "expand": [
+    3,
+    3
+   ],
+   "hp": 10,
+   "yield": 5,
+   "item": "Wood",
+   "after": "remove",
+   "blocks": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "stumpBlocks": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "stumpHp": 10,
+   "stumpYield": 2,
+   "sprite": {
+    "files": [
+     "tree_11.png"
+    ],
+    "frame": [
+     192,
+     192
+    ],
+    "size": 192,
+    "seconds": 0.15,
+    "offsetY": 0,
+    "anim": {
+     "IDLE": {
+      "row": 0,
+      "frames": 4
+     },
+     "CHOPPING": {
+      "row": 1,
+      "frames": 2
+     },
+     "REMAIN": {
+      "row": 2,
+      "frames": 1
+     }
+    }
+   },
+   "respawn": {
+    "seconds": 300,
+    "biomes": [
+     "Grass"
+    ]
+   },
+   "sound": {
+    "hit": "ogg/combat/axe-hit.ogg",
+    "down": "ogg/explosions/crate-break.ogg"
+   }
+  },
+  {
+   "name": "GoldMine",
+   "type": 13,
+   "color": "#808080",
+   "expand": [
+    2,
+    2
+   ],
+   "item": "Gold",
+   "hp": 15,
+   "yield": 3,
+   "after": "remain",
+   "stumpHp": 3,
+   "stumpYield": 1,
+   "sprite": {
+    "files": [
+     "goldmine.png"
+    ],
+    "frame": [
+     80,
+     80
+    ],
+    "seconds": 0.15,
+    "anim": {
+     "IDLE": {
+      "row": 0,
+      "frames": 1
+     },
+     "CHOPPING": {
+      "row": 1,
+      "frames": 4
+     },
+     "REMAIN": {
+      "row": 2,
+      "frames": 1
+     }
+    }
+   },
+   "blocks": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "stumpBlocks": [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "tool": "pickaxe",
+   "sound": {
+    "hit": "ogg/combat/hammer-smash.ogg",
+    "down": "ogg/pickups/coin-drop.ogg"
+   },
+   "respawn": {
+    "seconds": 300
+   }
+  },
+  {
+   "name": "Rock1",
+   "type": 14,
+   "color": "#808080",
+   "expand": [
+    1,
+    1
+   ],
+   "item": "Stone",
+   "hp": 10,
+   "yield": 5,
+   "after": "remove",
+   "stumpHp": 3,
+   "stumpYield": 1,
+   "sprite": {
+    "files": [
+     "rock_1.png"
+    ],
+    "frame": [
+     64,
+     64
+    ],
+    "seconds": 0.15,
+    "anim": {
+     "IDLE": {
+      "row": 0,
+      "frames": 1
+     },
+     "CHOPPING": {
+      "row": 1,
+      "frames": 4
+     },
+     "REMAIN": {
+      "row": 2,
+      "frames": 0
+     }
+    }
+   },
+   "blocks": [
+    [
+     1
+    ]
+   ],
+   "stumpBlocks": [
+    [
+     0
+    ]
+   ],
+   "tool": "pickaxe",
+   "sound": {
+    "hit": "ogg/combat/hammer-smash.ogg",
+    "down": "ogg/combat/punch.ogg"
+   },
+   "respawn": {
+    "seconds": 300,
+    "biomes": [
+     "Grass",
+     "Sand"
+    ]
+   }
+  },
+  {
+   "name": "Fish",
+   "type": 1,
+   "color": "#e08a3c",
+   "expand": [
+    1,
+    1
+   ],
+   "item": "Meat",
+   "hp": 2,
+   "yield": 1,
+   "water": true,
+   "after": "remove",
+   "respawn": {
+    "seconds": 60,
+    "biomes": []
+   },
+   "sprite": {
+    "files": [
+     "fish_school.png"
+    ],
+    "frame": [
+     128,
+     128
+    ],
+    "seconds": 0.25,
+    "anim": {
+     "IDLE": {
+      "row": 0,
+      "frames": 2
+     },
+     "CHOPPING": {
+      "row": 1,
+      "frames": 1
+     }
+    }
+   },
+   "blocks": [
+    [
+     0
+    ]
+   ],
+   "stumpBlocks": [
+    [
+     0
+    ]
+   ],
+   "interact": [
+    [
+     1
+    ]
+   ],
+   "stumpInteract": [
+    [
+     0
+    ]
+   ],
+   "tool": "net",
+   "sound": {
+    "hit": "ogg/creatures/slime.ogg",
+    "down": "ogg/interface/slider-tick.ogg"
+   }
+  },
+  {
+   "name": "Bushes",
+   "type": 22,
+   "color": "#808080",
+   "expand": [
+    1,
+    1
+   ],
+   "item": "Meat",
+   "hp": 6,
+   "yield": 3,
+   "after": "remain",
+   "stumpHp": 3,
+   "stumpYield": 1,
+   "sprite": {
+    "files": [
+     "bushes.png"
+    ],
+    "frame": [
+     64,
+     64
+    ],
+    "seconds": 0.15,
+    "anim": {
+     "IDLE": {
+      "row": 0,
+      "frames": 1
+     },
+     "CHOPPING": {
+      "row": 1,
+      "frames": 4
+     },
+     "REMAIN": {
+      "row": 2,
+      "frames": 1
+     }
+    }
+   },
+   "blocks": [
+    [
+     1
+    ]
+   ],
+   "stumpBlocks": [
+    [
+     0
+    ]
+   ],
+   "tool": "hands",
+   "respawn": {
+    "biomes": [
+     "Grass"
+    ],
+    "seconds": 30
+   },
+   "sound": {
+    "hit": "ogg/movement/double-jump.ogg",
+    "down": "ogg/combat/parry.ogg"
+   }
+  }
+ ],
+ "characters": [
+  {
+   "name": "Worker",
+   "color": "#40d060",
+   "expand": [
+    1,
+    1
+   ],
+   "body": [
+    24,
+    24
+   ],
+   "speed": 200,
+   "hp": 100,
+   "tools": [
+    "hands"
+   ],
+   "sprite": {
+    "files": [
+     "player.png"
+    ],
+    "frame": [
+     80,
+     80
+    ],
+    "size": 80,
+    "seconds": 0.15,
+    "offsetY": 0,
+    "anim": {
+     "IDLE": {
+      "row": 0,
+      "frames": 4
+     },
+     "MOVE": {
+      "row": 7,
+      "frames": 4
+     },
+     "ATTACK1": {
+      "row": 0,
+      "frames": 0
+     },
+     "ATTACK2": {
+      "row": 0,
+      "frames": 0
+     },
+     "KNIFE": {
+      "row": 1,
+      "frames": 4
+     },
+     "CHOP": {
+      "row": 2,
+      "frames": 4
+     },
+     "PICK": {
+      "row": 3,
+      "frames": 4
+     },
+     "GATHER": {
+      "row": 7,
+      "frames": 4
+     }
+    }
+   },
+   "hunger": 0,
+   "starve": 1,
+   "food": "Meat"
+  },
+  {
+   "name": "Saint",
+   "color": "#c040c0",
+   "expand": [
+    1,
+    2
+   ],
+   "body": [
+    24,
+    24
+   ],
+   "speed": 180,
+   "hp": 100,
+   "tools": [],
+   "sprite": {
+    "files": [
+     "saint.png"
+    ],
+    "frame": [
+     128,
+     128
+    ],
+    "seconds": 0.15,
+    "anim": {
+     "IDLE": {
+      "row": 2,
+      "frames": 4
+     },
+     "MOVE": {
+      "row": 2,
+      "frames": 4
+     },
+     "CHOP": {
+      "row": 2,
+      "frames": 0
+     },
+     "PICK": {
+      "row": 3,
+      "frames": 0
+     },
+     "KNIFE": {
+      "row": 4,
+      "frames": 0
+     },
+     "ATTACK1": {
+      "row": 5,
+      "frames": 0
+     },
+     "ATTACK2": {
+      "row": 6,
+      "frames": 0
+     },
+     "HEAL": {
+      "row": 0,
+      "frames": 4
+     },
+     "SHOOT": {
+      "row": 8,
+      "frames": 0
+     },
+     "HEALFX": {
+      "row": 1,
+      "frames": 4
+     }
+    }
+   },
+   "attack": {
+    "range": 4,
+    "damage": 30,
+    "cooldown": 3,
+    "windup": 0.4,
+    "kind": "heal",
+    "effect": {
+     "files": [],
+     "frame": [
+      64,
+      64
+     ],
+     "frames": 6,
+     "seconds": 0.08
+    }
+   }
+  },
+  {
+   "name": "Soldier",
+   "color": "#c040c0",
+   "expand": [
+    2,
+    2
+   ],
+   "body": [
+    24,
+    24
+   ],
+   "speed": 180,
+   "hp": 100,
+   "tools": [],
+   "sprite": {
+    "files": [
+     "soldier.png"
+    ],
+    "frame": [
+     192,
+     192
+    ],
+    "seconds": 0.15,
+    "anim": {
+     "IDLE": {
+      "row": 0,
+      "frames": 4
+     },
+     "MOVE": {
+      "row": 1,
+      "frames": 4
+     },
+     "CHOP": {
+      "row": 2,
+      "frames": 0
+     },
+     "PICK": {
+      "row": 3,
+      "frames": 0
+     },
+     "KNIFE": {
+      "row": 4,
+      "frames": 0
+     },
+     "ATTACK1": {
+      "row": 2,
+      "frames": 4
+     },
+     "ATTACK2": {
+      "row": 3,
+      "frames": 4
+     },
+     "HEAL": {
+      "row": 7,
+      "frames": 0
+     },
+     "SHOOT": {
+      "row": 8,
+      "frames": 0
+     }
+    }
+   },
+   "attack": {
+    "range": 1.3,
+    "damage": 10,
+    "cooldown": 0.7,
+    "windup": 0.25,
+    "kind": "melee",
+    "power": {
+     "damage": 30,
+     "cooldown": 2,
+     "every": 3
+    }
+   }
+  },
+  {
+   "name": "Archer",
+   "color": "#c040c0",
+   "expand": [
+    2,
+    2
+   ],
+   "body": [
+    24,
+    24
+   ],
+   "speed": 180,
+   "hp": 100,
+   "tools": [],
+   "sprite": {
+    "files": [
+     "archer.png"
+    ],
+    "frame": [
+     128,
+     128
+    ],
+    "seconds": 0.15,
+    "anim": {
+     "IDLE": {
+      "row": 0,
+      "frames": 4
+     },
+     "MOVE": {
+      "row": 1,
+      "frames": 4
+     },
+     "CHOP": {
+      "row": 2,
+      "frames": 0
+     },
+     "PICK": {
+      "row": 3,
+      "frames": 0
+     },
+     "KNIFE": {
+      "row": 4,
+      "frames": 0
+     },
+     "ATTACK1": {
+      "row": 5,
+      "frames": 0
+     },
+     "ATTACK2": {
+      "row": 6,
+      "frames": 0
+     },
+     "HEAL": {
+      "row": 7,
+      "frames": 0
+     },
+     "SHOOT": {
+      "row": 2,
+      "frames": 4
+     }
+    }
+   },
+   "attack": {
+    "range": 6,
+    "damage": 8,
+    "cooldown": 1,
+    "windup": 0.35,
+    "speed": 600,
+    "kind": "arrow",
+    "arrow": {
+     "files": [
+      "arrow.png"
+     ],
+     "size": [
+      64,
+      64
+     ]
+    }
+   }
+  },
+  {
+   "name": "Boat Character",
+   "color": "#c040c0",
+   "expand": [
+    1,
+    1
+   ],
+   "body": [
+    24,
+    24
+   ],
+   "speed": 180,
+   "hp": 100,
+   "tools": [
+    "net"
+   ],
+   "sprite": {
+    "files": [
+     "boat_ch.png"
+    ],
+    "frame": [
+     96,
+     96
+    ],
+    "seconds": 0.15,
+    "anim": {
+     "IDLE": {
+      "row": 0,
+      "frames": 2
+     },
+     "MOVE": {
+      "row": 1,
+      "frames": 4
+     },
+     "CHOP": {
+      "row": 2,
+      "frames": 0
+     },
+     "PICK": {
+      "row": 1,
+      "frames": 0
+     },
+     "KNIFE": {
+      "row": 4,
+      "frames": 0
+     },
+     "ATTACK1": {
+      "row": 5,
+      "frames": 0
+     },
+     "ATTACK2": {
+      "row": 6,
+      "frames": 0
+     },
+     "HEAL": {
+      "row": 7,
+      "frames": 0
+     },
+     "HEALFX": {
+      "row": 8,
+      "frames": 0
+     },
+     "SHOOT": {
+      "row": 9,
+      "frames": 0
+     },
+     "FISH": {
+      "row": 1,
+      "frames": 4
+     }
+    }
+   },
+   "sail": true
+  },
+  {
+   "name": "Lumberjack",
+   "color": "#40d060",
+   "expand": [
+    1,
+    1
+   ],
+   "body": [
+    24,
+    24
+   ],
+   "speed": 200,
+   "hp": 100,
+   "tools": [
+    "axe",
+    "hands"
+   ],
+   "sprite": {
+    "files": [
+     "player.png"
+    ],
+    "frame": [
+     80,
+     80
+    ],
+    "size": 80,
+    "seconds": 0.15,
+    "offsetY": 0,
+    "anim": {
+     "IDLE": {
+      "row": 0,
+      "frames": 4
+     },
+     "MOVE": {
+      "row": 2,
+      "frames": 4
+     },
+     "ATTACK1": {
+      "row": 0,
+      "frames": 0
+     },
+     "ATTACK2": {
+      "row": 0,
+      "frames": 0
+     },
+     "KNIFE": {
+      "row": 1,
+      "frames": 0
+     },
+     "CHOP": {
+      "row": 2,
+      "frames": 4
+     },
+     "PICK": {
+      "row": 3,
+      "frames": 0
+     }
+    }
+   },
+   "hunger": 0.2,
+   "starve": 1
+  },
+  {
+   "name": "Butcher",
+   "color": "#40d060",
+   "expand": [
+    1,
+    1
+   ],
+   "body": [
+    24,
+    24
+   ],
+   "speed": 200,
+   "hp": 100,
+   "tools": [
+    "knife",
+    "hands"
+   ],
+   "sprite": {
+    "files": [
+     "player.png"
+    ],
+    "frame": [
+     80,
+     80
+    ],
+    "size": 80,
+    "seconds": 0.15,
+    "offsetY": 0,
+    "anim": {
+     "IDLE": {
+      "row": 0,
+      "frames": 4
+     },
+     "MOVE": {
+      "row": 1,
+      "frames": 4
+     },
+     "ATTACK1": {
+      "row": 0,
+      "frames": 0
+     },
+     "ATTACK2": {
+      "row": 0,
+      "frames": 0
+     },
+     "KNIFE": {
+      "row": 1,
+      "frames": 4
+     },
+     "CHOP": {
+      "row": 2,
+      "frames": 0
+     },
+     "PICK": {
+      "row": 3,
+      "frames": 0
+     }
+    }
+   },
+   "hunger": 0.2,
+   "starve": 1
+  },
+  {
+   "name": "Miner",
+   "color": "#40d060",
+   "expand": [
+    1,
+    1
+   ],
+   "body": [
+    24,
+    24
+   ],
+   "speed": 200,
+   "hp": 100,
+   "tools": [
+    "pickaxe",
+    "hands"
+   ],
+   "sprite": {
+    "files": [
+     "player.png"
+    ],
+    "frame": [
+     80,
+     80
+    ],
+    "size": 80,
+    "seconds": 0.15,
+    "offsetY": 0,
+    "anim": {
+     "IDLE": {
+      "row": 0,
+      "frames": 4
+     },
+     "MOVE": {
+      "row": 3,
+      "frames": 4
+     },
+     "ATTACK1": {
+      "row": 0,
+      "frames": 0
+     },
+     "ATTACK2": {
+      "row": 0,
+      "frames": 0
+     },
+     "KNIFE": {
+      "row": 1,
+      "frames": 0
+     },
+     "CHOP": {
+      "row": 2,
+      "frames": 0
+     },
+     "PICK": {
+      "row": 3,
+      "frames": 4
+     }
+    }
+   },
+   "hunger": 0,
+   "starve": 1
+  }
+ ],
+ "creatures": [
+  {
+   "name": "Sheep",
+   "color": "#eeeeee",
+   "expand": [
+    1,
+    1
+   ],
+   "body": [
+    24,
+    24
+   ],
+   "hp": 3,
+   "speed": 50,
+   "radius": 3,
+   "item": "Meat",
+   "yield": 2,
+   "respawn": 72,
+   "sprite": {
+    "files": [
+     "player.png"
+    ],
+    "frame": [
+     80,
+     80
+    ],
+    "seconds": 0.2,
+    "anim": {
+     "IDLE": {
+      "row": 8,
+      "frames": 4
+     },
+     "MOVE": {
+      "row": 8,
+      "frames": 4
+     },
+     "HURT": {
+      "row": 8,
+      "frames": 4
+     }
+    }
+   },
+   "perDay": 0,
+   "biomes": [
+    "Grass"
+   ],
+   "max": 2,
+   "herd": 3,
+   "scale": [
+    0.5,
+    1.5
+   ],
+   "growth": 0.1,
+   "foodPerSec": 1,
+   "litter": 1,
+   "generations": 1
+  },
+  {
+   "name": "Wolf1",
+   "color": "#eeeeee",
+   "expand": [
+    1,
+    1
+   ],
+   "body": [
+    24,
+    24
+   ],
+   "hp": 3,
+   "speed": 50,
+   "radius": 3,
+   "item": "Meat",
+   "yield": 2,
+   "respawn": 60,
+   "perDay": 0,
+   "max": 8,
+   "herd": 10,
+   "biomes": [
+    "Grass"
+   ],
+   "scale": [
+    0.5,
+    2.5
+   ],
+   "growth": 0.007,
+   "foodPerSec": 1,
+   "litter": 1,
+   "herdSize": 4,
+   "sprite": {
+    "files": [
+     "wolf.png"
+    ],
+    "frame": [
+     128,
+     128
+    ],
+    "seconds": 0.2,
+    "anim": {
+     "IDLE": {
+      "row": 0,
+      "frames": 2
+     },
+     "MOVE": {
+      "row": 1,
+      "frames": 4
+     },
+     "HURT": {
+      "row": 2,
+      "frames": 1
+     },
+     "ATTACK": {
+      "row": 3,
+      "frames": 2
+     }
+    }
+   },
+   "hostile": true
+  },
+  {
+   "name": "Squria",
+   "color": "#eeeeee",
+   "expand": [
+    1,
+    1
+   ],
+   "body": [
+    24,
+    24
+   ],
+   "hp": 3,
+   "speed": 50,
+   "radius": 3,
+   "item": "Meat",
+   "yield": 2,
+   "respawn": 60,
+   "perDay": 0,
+   "max": 8,
+   "herd": 10,
+   "biomes": [
+    "Grass"
+   ],
+   "scale": [
+    0.5,
+    1.5
+   ],
+   "growth": 0.01,
+   "foodPerSec": 1,
+   "litter": 1,
+   "herdSize": 4,
+   "sprite": {
+    "files": [
+     "squirll.png"
+    ],
+    "frame": [
+     64,
+     64
+    ],
+    "seconds": 0.2,
+    "anim": {
+     "IDLE": {
+      "row": 1,
+      "frames": 4
+     },
+     "MOVE": {
+      "row": 2,
+      "frames": 4
+     },
+     "HURT": {
+      "row": 5,
+      "frames": 5
+     },
+     "ATTACK": {
+      "row": 3,
+      "frames": 0
+     }
+    }
+   }
+  },
+  {
+   "name": "Rabbit",
+   "color": "#eeeeee",
+   "expand": [
+    1,
+    1
+   ],
+   "body": [
+    24,
+    24
+   ],
+   "hp": 3,
+   "speed": 50,
+   "radius": 3,
+   "item": "Meat",
+   "yield": 2,
+   "respawn": 60,
+   "perDay": 0,
+   "max": 8,
+   "herd": 10,
+   "biomes": [
+    "Grass"
+   ],
+   "scale": [
+    0.5,
+    1.5
+   ],
+   "growth": 0.01,
+   "foodPerSec": 1,
+   "litter": 1,
+   "herdSize": 4,
+   "sprite": {
+    "files": [
+     "rabbit.png"
+    ],
+    "frame": [
+     64,
+     64
+    ],
+    "seconds": 0.2,
+    "anim": {
+     "IDLE": {
+      "row": 0,
+      "frames": 4
+     },
+     "MOVE": {
+      "row": 2,
+      "frames": 4
+     },
+     "HURT": {
+      "row": 3,
+      "frames": 4
+     },
+     "ATTACK": {
+      "row": 3,
+      "frames": 0
+     }
+    }
+   }
+  },
+  {
+   "name": "Peigon",
+   "color": "#eeeeee",
+   "expand": [
+    1,
+    1
+   ],
+   "body": [
+    24,
+    24
+   ],
+   "hp": 3,
+   "speed": 50,
+   "radius": 3,
+   "item": "Meat",
+   "yield": 20,
+   "respawn": 60,
+   "perDay": 0,
+   "max": 8,
+   "herd": 10,
+   "biomes": [
+    "Grass"
+   ],
+   "scale": [
+    0.5,
+    1.5
+   ],
+   "growth": 0.01,
+   "foodPerSec": 1,
+   "litter": 1,
+   "herdSize": 4,
+   "sprite": {
+    "files": [
+     "peigon.png"
+    ],
+    "frame": [
+     64,
+     64
+    ],
+    "seconds": 0.2,
+    "anim": {
+     "IDLE": {
+      "row": 0,
+      "frames": 4
+     },
+     "MOVE": {
+      "row": 1,
+      "frames": 4
+     },
+     "HURT": {
+      "row": 2,
+      "frames": 4
+     },
+     "ATTACK": {
+      "row": 3,
+      "frames": 0
+     }
+    }
+   },
+   "flying": true,
+   "harvest": "arrow"
+  }
+ ]
+}
