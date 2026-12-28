@@ -105,8 +105,8 @@ Open the demo link at the top. The demo starts in **Real mode** (fog of war). So
 
 ## Credits
 
-- Art, animation & Game design: ****IsunKazemi**** [link to their page](https://github.com/IsunKazemi)
-- Code: **AAAsHHH**
+- Art, animation & Game design: **IsunKazemi** [link to their page](https://github.com/IsunKazemi)
+- Code: **AAAsHHH** [link to their page](https://github.com/AAAsHHH/AAAsHHH)
 - Sound effects: CC0 sound pack by **SpritePilot**
 
 ## Links
