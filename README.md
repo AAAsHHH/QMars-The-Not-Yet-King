@@ -121,14 +121,6 @@ Runs in the browser on a PC or a phone. A host can let up to **8 players** join 
 
 Open the demo link at the top. The demo starts in **Real mode** (fog of war). Sound starts after your first click.
 
-## Run your own server (Windows)
-
-1. Download the release and unzip it.
-2. Start `mpserver.exe`.
-3. Open `http://localhost:8080` in a browser. Other devices on your network use `http://<this PC's IP>:8080`.
-4. The world is saved automatically every 15 seconds, after changes, and when you close the server window.
-
-The editor is at `http://localhost:8080/editor.html` and only works on the PC that runs the server.
 
 ## Credits
 
@@ -138,10 +130,8 @@ The editor is at `http://localhost:8080/editor.html` and only works on the PC th
 
 ## Links
 
-- 🎮 Demo: https://YOUR-NAME.github.io/YOUR-REPO/
-- 💬 Discord: *(add link)*
-- ⭐ Wishlist on Steam: *(add link when the page is live)*
-- 🕹️ Version 1: *(link to the v1 release)*
+- 🎮 Demo: https://aaashhh.github.io/QMars-The-Not-Yet-King/
+- 🕹️ Version 1: *([link to the v1 release](https://aaashhh.github.io/AAAsHHH/))*
 
 ## License
 
