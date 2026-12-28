@@ -7,7 +7,7 @@
 A top-down team war that runs in your browser. Build a base, survive the dark nights,
 become a soldier, archer or healer, and fight through the fog of war.
 
-### [▶ PLAY THE DEMO](https://YOUR-NAME.github.io/YOUR-REPO/)
+### [▶ PLAY THE DEMO](https://aaashhh.github.io/QMars-The-Not-Yet-King/)
 
 `Version 2.0` · 1-8 players · pixel art · PC and phone
 
