@@ -48,40 +48,40 @@ QMars got bored of the empty world, so he made a game for himself.
 ### 🌫️ A war in the fog
 Red and Blue each start on their own island. You only see what your team has explored, so scouting decides who moves first.
 
-> 🎬 **GIF PLACEHOLDER — media/fog-of-war.gif** *(5-8 s: the map revealing while you explore)*
+> 🎬
 >
-> ![Fog of war](media/animals.gif)
+> ![Fog of war](media/fog-of-war.gif)
 
 
 ### ⚔️ Become what you need
 Click a barracks, archery range or church and you turn into a **soldier, archer or healer**.
-Every action gives experience, and every level makes you stronger.
+Every action gives experience, and every level makes you stronger. for example you are now lumberjack :)) oh God.
 
-> 🎬 **GIF PLACEHOLDER — `media/become-soldier.gif`** *(click a building, become a soldier, short fight)*
+> 🎬
 >
-> `<!-- ![Become a soldier](media/become-soldier.gif) -->`
+>  ![Become a soldier](media/become-soldier.gif)
 
 ### 🌙 Survive the night
 When it gets dark you really cannot see. Torches and campfires light your base, but a fire only burns while it holds wood.
 And hunger never stops.
 
-> 🎬 **GIF PLACEHOLDER — `media/night.gif`** *(dusk falls, a campfire is fed with wood)*
+> 🎬 
 >
-> `<!-- ![Night](media/night.gif) -->`
+>  ![Night](media/night.gif)
 
 ### ⛏️ Dig in
 Raise the ground into cliffs, then dig tunnels and caves into them. A tunnel needs a block beside it to hold up the rock above.
 
-> 🎬 **GIF PLACEHOLDER — `media/tunnels.gif`** *(digging a tunnel and lighting it)*
+> 🎬 
 >
-> `<!-- ![Tunnels](media/tunnels.gif) -->`
+>  ![Tunnels](media/tunnels.gif)
 
 ### 🐑 A living world
 Herds grow up and breed, wolves hunt, birds fly overhead. Every biome has its own ambient sound, and sounds pan and fade with distance.
 
-> 🎬 **GIF PLACEHOLDER — `media/animals.gif`** *(a herd with young, a wolf chase)*
+> 🎬
 >
-> `<!-- ![Animals](media/animals.gif) -->`
+>  ![Animals](media/animals.gif)
 
 
 ### 📱 Play anywhere
