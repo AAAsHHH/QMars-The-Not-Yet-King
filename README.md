@@ -82,12 +82,6 @@ Herds grow up and breed, wolves hunt, birds fly overhead. Every biome has its ow
 >
 > `<!-- ![Animals](media/animals.gif) -->`
 
-### 🛠️ Make it yours
-A built-in **visual editor** lets you add your own pictures, characters, animals, resources, biomes and sounds — no code needed.
-
-> 🖼️ **SCREENSHOT PLACEHOLDER — `media/editor.png`**
->
-> `<!-- ![Editor](media/editor.png) -->`
 
 ### 📱 Play anywhere
 Runs in the browser on a PC or a phone. A host can let up to **8 players** join over the network, solo or as a team.
