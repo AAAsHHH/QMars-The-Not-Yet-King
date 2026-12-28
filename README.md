@@ -48,7 +48,7 @@ QMars got bored of the empty world, so he made a game for himself.
 ### 🌫️ A war in the fog
 Red and Blue each start on their own island. You only see what your team has explored, so scouting decides who moves first.
 
-> 🎬 **GIF PLACEHOLDER — `media/fog-of-war.gif`** *(5-8 s: the map revealing while you explore)*
+> 🎬 **GIF PLACEHOLDER — media/fog-of-war.gif** *(5-8 s: the map revealing while you explore)*
 >
 > [Fog of war](media/animals.gif.mp4)
 
