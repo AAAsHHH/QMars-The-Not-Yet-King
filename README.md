@@ -106,7 +106,7 @@ Open the demo link at the top. The demo starts in **Real mode** (fog of war). So
 ## Credits
 
 - Game design, and art: **IsunKazemi**
-- code: AAAsHHH
+- code: **AAAsHHH**
 - Sound effects: CC0 sound pack by **SpritePilot**
 
 ## Links
