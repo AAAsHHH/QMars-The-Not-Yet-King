@@ -116,4 +116,4 @@ Open the demo link at the top. The demo starts in **Real mode** (fog of war). So
 
 ## License
 
-*(Add your license here, for example MIT for the code. Your sounds are CC0; check the license of every picture you use.)*
+*Cool*
